@@ -9,7 +9,7 @@
   <br>
   <strong>DESENVOLVIMENTO ANDROID</strong>
   <br>
-  <strong>2020</strong>
+  <strong>2019</strong>
 </p>
 
 <p align="right">
@@ -169,6 +169,6 @@ Obrigado por consultar, divulgar ou contribuir.
 
 ## Direitos e licença
 
-Código e documentação com copyright 2020 do autor.
+Código e documentação com copyright 2019 do autor.
 
 Licenciado sob a MIT License. Veja o arquivo `LICENSE` para mais detalhes.
